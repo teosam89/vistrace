@@ -22,9 +22,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/demo.gif" width="920" alt="A project's architecture map lighting up part by part as it was built, then the finished app being scrolled">
-  <br>
-  <sub>The demo project was made in Chinese. Vistrace's interface also comes in English and Traditional Chinese.</sub>
+  <img src="assets/demo.en.gif" width="920" alt="A project's architecture map lighting up part by part as it was built, then the finished app being scrolled">
 </p>
 
 > **Status:** early access, Windows first. Vistrace is free to download and use. Its source code is not public.
@@ -69,30 +67,33 @@ AI tools can write code fast. You often cannot tell what they built, why, or whe
 
 The whole workflow, every role and every safety rule is shown inside the app, under **Settings › Workflow**.
 
-## Built with Vistrace: 刷一刷
+## Built with Vistrace: Shuashua
 
 <p align="center">
-  <img src="assets/app-feed.png" width="30%" alt="The feed: one video per screen, with like, comment and share on the right">
-  <img src="assets/app-comments.png" width="30%" alt="The comments drawer">
-  <img src="assets/app-profile.png" width="30%" alt="The author's page with a grid of works">
+  <img src="assets/app-feed.en.png" width="30%" alt="The feed: one video per screen, with like, comment and share on the right">
+  <img src="assets/app-comments.en.png" width="30%" alt="The comments drawer">
+  <img src="assets/app-profile.en.png" width="30%" alt="The author's page with a grid of works">
 </p>
 
-刷一刷 ("swipe, swipe") is a short-video web app, built with Vistrace from one sentence:
+Shuashua is a short-video web app, built with Vistrace from one paragraph:
 
-> 刷一刷：一个仿短视频应用，可以上下滑着看视频、点赞、评论、看作者主页；视频是我自己的作品，我会放在 media 文件夹里
->
-> *(A short-video app: swipe up and down to watch, like, comment and visit the author's page. The videos are my own work, and I'll put them in a media folder.)*
+> Shuashua: a short-video app. Swipe up and down to watch, one video per screen. Like, comment and share each video, and visit the author's page with a grid of all their works. Dark look, landscape videos shown whole over a blurred background, and a phone-width column on a computer. Each video has a few sample comments. The videos are my own work; I'll put them in a media folder with a list of their titles and captions.
 
-- **Dig** asked two rounds of questions and wrote 24 decisions into the plan.
-- **The Planner** split the plan into 7 parts in 3 phases. The map at the top of this page replays them being built.
-- **14 steps** were built, checked and adopted, each with its own Change Card.
-  - The first seven made the video list, the feed, the captions, the action column, the comments drawer, the author's page and the bottom bar.
-  - The other seven gave it one dark look, framed landscape videos for a vertical screen, made a phone-width column on desktop, added demo comments, replaced the starter's leftover text, kept the author's last row of works clear of the bottom bar, and wrote comments for newly added works.
-  - One more step failed the project's own tests and never reached the project.
-- **It used about 380 turns** of a Claude subscription.
-- **By hand,** the author only managed the video clips (twelve, added in two batches) and a short list of their titles, captions and counts. Every page and every line of code came from Vistrace steps.
+- **Dig** asked two rounds of questions, and flagged a conflict between sharing links and running only on your own computer.
+- **The Planner** split the plan into 5 parts. The map at the top of this page replays them being built.
+- **8 steps** were built, checked and adopted, each with its own Change Card:
+  - the video list;
+  - the feed, in two steps;
+  - like and share;
+  - the comments drawer;
+  - the author's page;
+  - sample comments for every video;
+  - deleting the starter's leftover pages.
+- **One step failed** three times, because Vistrace's Executor could not yet delete files. That gap was fixed in Vistrace itself, and the deletion was then done as its own step.
+- **It used about 280 turns** of a Claude subscription.
+- **By hand,** the author only added the twelve video clips and a short list of their titles and captions. Every page and every line of code came from Vistrace steps.
 
-The clips are the author's own short films. 刷一刷 is an original demo in the short-video genre, and is not affiliated with any platform.
+The clips are the author's own short films. Shuashua is an original demo in the short-video genre, and is not affiliated with any platform. It also has a Chinese twin, 刷一刷, shown in the [Chinese README](README.zh-CN.md).
 
 ## Features
 
@@ -182,7 +183,7 @@ Found a bug or have an idea? Open an [issue](https://github.com/teosam89/vistrac
 
 Vistrace is free to use for personal and commercial work. You may not redistribute, resell or reverse-engineer it. See [LICENSE](LICENSE.md) for the full terms, and `THIRD-PARTY-LICENSES.txt` in the download for the open-source components it includes.
 
-The video clips in the 刷一刷 demo are © 小政zzzzz.
+The video clips in the Shuashua demo are © 小政zzzzz.
 
 <p align="center">Made by <b>小政zzzzz</b></p>
 
