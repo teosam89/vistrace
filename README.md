@@ -139,8 +139,6 @@ You can mix them: for example, plan with one engine, build with another, and rev
 
 3. **Install.** Tick **I have read and agree to the Vistrace License Agreement**, then click **Install**. It installs for your Windows account only, needs no administrator, and adds a desktop icon.
 
-   > **Keep the install folder as it is.** In 0.2.0, **Change...** installs straight into the folder you pick and can delete a `Git`, `node` or `app` folder already in it. Version 0.2.1 fixes this. Until then, leave the folder at its default.
-
 <p align="center">
   <img src="assets/install/installer-ready.en.png" width="520" alt="Tick the licence box, then click Install">
 </p>
