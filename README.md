@@ -168,7 +168,7 @@ You can mix them: for example, plan with one engine, build with another, and rev
 **Uninstall** from Windows **Settings › Apps › Installed apps › Vistrace**. Your projects and settings are kept.
 
 **You need:**
-- Windows 10 or 11 (x64);
+- Windows 10 or 11 (x64), on a PC that only you use (Vistrace is not yet made for a PC that several Windows accounts share);
 - one of: a Claude subscription, a ChatGPT subscription, or an API key.
 
 Everything else, including Git and Node.js, comes with the installer.
