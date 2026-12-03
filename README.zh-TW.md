@@ -124,30 +124,70 @@ AI 寫程式很快，但你往往不知道它做了什麼、為什麼這樣做�
 
 可以混著用，例如用一種引擎做計畫、另一種動手做、第三種來審查。
 
-## 下載
+## 安裝
 
-1. 從 [Releases](https://github.com/teosam89/vistrace/releases/latest) 下載 `vistrace-win-x64-<版本>.zip`，解壓縮到任意位置。
-2. 雙擊 **Start Vistrace**，它會在一個獨立視窗裡打開。
-3. 在 **設定** 裡登入 Claude Code 或 Codex，或者設定一個 API key，然後寫下你的想法。
+1. 從 [Releases](https://github.com/teosam89/vistrace/releases/latest) **下載** `Vistrace-Setup-<版本>.exe`。
+
+2. **雙擊開啟。** Windows 可能會跳出藍色的「Windows 已保護您的電腦」，這是因為 Vistrace 還是新軟體，還沒有做程式碼簽章。點 **其他資訊**，再點 **仍要執行**。
+
+<p align="center">
+  <img src="assets/install/smartscreen-1.zh-TW.png" width="400" alt="Windows 已保護您的電腦：點「其他資訊」">
+  <img src="assets/install/smartscreen-2.zh-TW.png" width="400" alt="再點「仍要執行」">
+</p>
+
+3. **安裝。** 勾選 **我已閱讀並同意《Vistrace 授權合約》**，再點 **安裝**。它只裝在你自己的 Windows 帳戶裡，不需要系統管理員權限，會在桌面放一個圖示。
+
+<p align="center">
+  <img src="assets/install/installer-ready.zh-TW.png" width="520" alt="勾選同意授權合約，再點安裝">
+</p>
+
+4. **設定。** 第一次開啟 Vistrace 時，會有一個簡短的精靈帶你設定：
+   - 選語言；
+   - 選要用的 AI。選 Claude 訂閱或 ChatGPT 訂閱時，如果電腦上還沒裝對應的程式，Vistrace 會幫你裝好並登入。也可以直接貼上一個 API key，例如 DeepSeek 或 Kimi；
+   - 選專案放在哪裡。
+
+<p align="center">
+  <img src="assets/install/wizard-choose-ai.zh-TW.png" width="400" alt="選一個 AI 來幫你做">
+  <img src="assets/install/wizard-claude-ready.zh-TW.png" width="400" alt="Claude Code 已裝好並登入">
+</p>
+
+5. **寫下你的想法。** 就這樣。
+
+**平常**雙擊桌面上的 Vistrace 圖示就能開啟。執行時，時鐘旁邊會有一隻貓頭鷹，按右鍵可以開啟或結束 Vistrace。
+
+**更新：** 有新版本時，側欄底部會提示。點 **下載並安裝**，Vistrace 會自己更新、重新開啟，你的專案、設定和 key 都不會動。有步驟正在進行時，它不會更新。不想讓它檢查，可以在 **設定 › 關於** 裡關掉。
+
+<p align="center">
+  <img src="assets/install/update-dialog.zh-TW.png" width="640" alt="有新版本：下載並安裝">
+</p>
+
+**解除安裝：** 開啟 Windows **設定 › 應用程式 › 已安裝的應用程式 › Vistrace**，點解除安裝。你的專案和設定都會保留。
 
 **需要：**
 - Windows 10 或 11（x64）；
-- [Git for Windows](https://git-scm.com)；
-- 至少一個引擎：已登入的 Claude Code 或 Codex，或者一個 API key。
+- 下面任選一個：Claude 訂閱、ChatGPT 訂閱，或者一個 API key。
 
-下載包裡已經附了 Node.js。
+其他東西，包括 Git 和 Node.js，安裝檔裡都附了。
 
-要停止就雙擊 **Stop Vistrace**。更新時直接替換整個資料夾，你的專案和設定都會保留。
+<details>
+<summary>想用免安裝的可攜版？</summary>
+
+改下載 `vistrace-win-x64-<版本>.zip`，解壓縮到任意位置，雙擊 **Start Vistrace** 就能開啟，雙擊 **Stop Vistrace** 停止。可攜版不會檢查更新：要更新時，先停止它，再替換整個資料夾。你的專案和設定都會保留。
+
+</details>
 
 ## 隱私與安全
 
 - **只在本機：** 應用程式執行在 `127.0.0.1`，不會暴露給你的網路。
-- **不會多送任何資料出去：** 只有你選的引擎的模型呼叫、需求挖掘的上網查資料、為它新建的專案安裝相依套件，以及你自己發起的登入。沒有資料回報、沒有統計分析、也不檢查更新。
+- **不會多送任何資料出去：** 只有你選的引擎的模型呼叫、需求挖掘的上網查資料、為它新建的專案安裝相依套件，你自己發起的登入，以及安裝版每天一次的匿名新版本檢查（可以關掉）。沒有資料回報，也沒有統計分析。
 - **key** 存在 Windows 認證管理員裡，從不寫進檔案。
 - **彼此隔離：** 每一步都在自己的專案副本裡做，只能改自己那部分檔案，碰不到專案的 git 歷史；超出範圍的修改會被改回去。
 - **絕不燒錄硬體：** 物聯網專案一直用模擬感測器，直到你自己去燒錄裝置。
 
 ## 常見問題
+
+**為什麼 Windows 說「已保護您的電腦」？**
+Vistrace 還是新軟體，還沒有做程式碼簽章，所以 Windows SmartScreen 不認得它。點 **其他資訊**，再點 **仍要執行** 就行。安裝檔請只從本頁的 Releases 下載。
 
 **Vistrace 開源嗎？**
 不開源。可以免費下載、免費使用，但原始碼不公開。下載包裡附有它用到的開源元件的授權條款。
@@ -167,6 +207,7 @@ Vistrace 本身免費。AI 做事用的是你自己的訂閱或 API 帳號。
 ## 路線圖
 
 - [x] Windows 版
+- [x] 安裝程式、首次設定精靈和一鍵更新
 - [x] Claude Code、Codex 和 OpenAI API 引擎，按角色分別選
 - [x] 工作流全圖
 - [x] 可選角色的開關

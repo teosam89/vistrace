@@ -126,30 +126,70 @@ The clips are the author's own short films. Shuashua is an original demo in the 
 
 You can mix them: for example, plan with one engine, build with another, and review with a third.
 
-## Download
+## Install
 
-1. Download `vistrace-win-x64-<version>.zip` from [Releases](https://github.com/teosam89/vistrace/releases/latest) and unzip it anywhere.
-2. Double-click **Start Vistrace**. It opens in its own window.
-3. In **Settings**, sign in to Claude Code or Codex, or add an API key. Then type your idea.
+1. **Download** `Vistrace-Setup-<version>.exe` from [Releases](https://github.com/teosam89/vistrace/releases/latest).
+
+2. **Open it.** Windows may show a blue box, "Windows protected your PC". This happens because Vistrace is new and not code-signed yet. Click **More info**, then **Run anyway**.
+
+<p align="center">
+  <img src="assets/install/smartscreen-1.en.png" width="400" alt="Windows protected your PC: click More info">
+  <img src="assets/install/smartscreen-2.en.png" width="400" alt="Then click Run anyway">
+</p>
+
+3. **Install.** Tick **I have read and agree to the Vistrace License Agreement**, then click **Install**. It installs for your Windows account only, needs no administrator, and adds a desktop icon.
+
+<p align="center">
+  <img src="assets/install/installer-ready.en.png" width="520" alt="Tick the licence box, then click Install">
+</p>
+
+4. **Set it up.** The first time Vistrace opens, a short guide walks you through it:
+   - pick your language;
+   - pick the AI to use. If you choose a Claude or ChatGPT subscription and its app is not on your PC yet, Vistrace installs it and signs you in. You can also paste an API key, such as DeepSeek or Kimi;
+   - pick where your projects go.
+
+<p align="center">
+  <img src="assets/install/wizard-choose-ai.en.png" width="400" alt="Choose the AI you want to use">
+  <img src="assets/install/wizard-claude-ready.en.png" width="400" alt="Claude Code installed and signed in">
+</p>
+
+5. **Type your idea.** That is all.
+
+**Every day,** double-click the Vistrace icon on your desktop. While Vistrace runs, an owl sits by the clock. Right-click it to open or quit Vistrace.
+
+**Updates.** When a new version comes out, the bottom of the sidebar says so. Click **Download and install**. Vistrace updates itself and reopens, and your projects, settings and keys stay as they are. It never updates while a step is running. To turn the check off, go to **Settings › About**.
+
+<p align="center">
+  <img src="assets/install/update-dialog.en.png" width="640" alt="A new version is available: Download and install">
+</p>
+
+**Uninstall** from Windows **Settings › Apps › Installed apps › Vistrace**. Your projects and settings are kept.
 
 **You need:**
 - Windows 10 or 11 (x64);
-- [Git for Windows](https://git-scm.com);
-- at least one engine: Claude Code or Codex signed in, or an API key.
+- one of: a Claude subscription, a ChatGPT subscription, or an API key.
 
-Node.js is included in the download.
+Everything else, including Git and Node.js, comes with the installer.
 
-To stop Vistrace, double-click **Stop Vistrace**. To update, replace the folder; your projects and settings are kept.
+<details>
+<summary>Prefer a portable folder?</summary>
+
+Download `vistrace-win-x64-<version>.zip` instead, unzip it anywhere and double-click **Start Vistrace**. **Stop Vistrace** stops it. The portable folder does not check for updates: to update, stop it and replace the folder. Your projects and settings are kept.
+
+</details>
 
 ## Privacy and safety
 
 - **Local only.** The app runs at `127.0.0.1` and is never exposed to your network.
-- **Nothing extra leaves your computer.** Only the model calls to the engines you chose, Dig's web research, package installs for projects it creates, and the sign-in you start yourself. There is no telemetry, no analytics and no update checks.
+- **Nothing extra leaves your computer.** Only the model calls to the engines you chose, Dig's web research, package installs for projects it creates, the sign-in you start yourself, and, in the installed version, one anonymous check a day for a new Vistrace release (you can turn it off). There is no telemetry and no analytics.
 - **Keys** live in the Windows Credential Manager, never in files.
 - **Isolation.** Each step works in its own copy of the project, can only change its own files, and cannot touch your project's git history. Anything outside its scope is put back.
 - **Hardware is never flashed.** IoT projects run against a simulated sensor until you flash a device yourself.
 
 ## FAQ
+
+**Why does Windows say it protected my PC?**
+Vistrace is new and not code-signed yet, so Windows SmartScreen does not know it. Click **More info**, then **Run anyway**. The installer is the one published on this page's Releases.
 
 **Is Vistrace open source?**
 No. Vistrace is free to download and use, but its source code is not published. The download includes the licences of the open-source components it uses.
@@ -169,6 +209,7 @@ Yes. That is who it is designed for. Developers get a developer mode with more d
 ## Roadmap
 
 - [x] Windows release
+- [x] An installer, a first-run guide and one-click updates
 - [x] Claude Code, Codex and OpenAI API engines, chosen per role
 - [x] The workflow map
 - [x] Switches for optional roles
