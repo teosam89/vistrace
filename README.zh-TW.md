@@ -45,10 +45,7 @@ AI 寫程式很快，但你往往不知道它做了什麼、為什麼這樣做�
 ## 架構
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/architecture.zh-TW.dark.svg">
-    <img src="assets/architecture.zh-TW.svg" width="920" alt="左右對比。一般做法：你直接給 AI agent 寫提示詞，中間什麼都沒有，程式碼邊做邊被直接改。用 Vistrace：你只說想法、最後按採用；Vistrace 在你自己的電腦上問到清楚為止、拆成小步驟、每一步在獨立副本裡做、自動檢查並由另一個 AI 把關、用白話的變更卡片說明、還有即時架構圖和花費上限；寫程式的還是同樣的 AI agent；你的程式碼只有你按採用才會改。">
-  </picture>
+  <img src="assets/architecture.zh-TW.svg" width="920" alt="左右對比。一般做法：你直接給 AI agent 寫提示詞，中間什麼都沒有，程式碼邊做邊被直接改。用 Vistrace：你只說想法、最後按採用；Vistrace 在你自己的電腦上問到清楚為止、拆成小步驟、每一步在獨立副本裡做、自動檢查並由另一個 AI 把關、用白話的變更卡片說明、還有即時架構圖和花費上限；寫程式的還是同樣的 AI agent；你的程式碼只有你按採用才會改。">
 </p>
 
 **這不就是 IDE 加幾個 skill，或者又一個 agent 框架嗎？** 不是。Vistrace 不做模型，也不做新的寫程式 agent：它的執行者，就是你已經在用的 Claude Code、Codex 或 API。Vistrace 做的是這些 agent 周圍、原本要你自己補上的那一層。
@@ -66,10 +63,7 @@ AI 寫程式很快，但你往往不知道它做了什麼、為什麼這樣做�
 ## 怎麼運作
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works.zh-TW.dark.svg">
-    <img src="assets/how-it-works.zh-TW.svg" width="920" alt="Vistrace 怎麼運作：你寫下想法，需求挖掘分幾輪提問，規劃者拆成步驟，執行者逐步製作並經過自動檢查和評估者把關，你從變更卡片採用每個改動">
-  </picture>
+  <img src="assets/how-it-works.zh-TW.svg" width="920" alt="Vistrace 怎麼運作：你寫下想法，需求挖掘分幾輪提問，規劃者拆成步驟，執行者逐步製作並經過自動檢查和評估者把關，你從變更卡片採用每個改動">
 </p>
 
 1. **在首頁寫下你的想法**，用你自己的話就行。

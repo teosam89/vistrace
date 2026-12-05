@@ -43,10 +43,7 @@ AI tools can write code fast. You often cannot tell what they built, why, or whe
 ## Architecture
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/architecture.dark.svg">
-    <img src="assets/architecture.svg" width="920" alt="Two columns. The usual way: you write prompts to an AI agent, nothing sits in between, and your code is changed directly. With Vistrace: you describe the idea and press Adopt; Vistrace, on your own computer, asks until it is clear, splits the work into small steps, runs each step in its own copy, checks it with a second AI review, explains it on a plain-words Change Card and keeps a live map and spend limits; the same AI agents do the coding; your code changes only when you press Adopt.">
-  </picture>
+  <img src="assets/architecture.svg" width="920" alt="Two columns. The usual way: you write prompts to an AI agent, nothing sits in between, and your code is changed directly. With Vistrace: you describe the idea and press Adopt; Vistrace, on your own computer, asks until it is clear, splits the work into small steps, runs each step in its own copy, checks it with a second AI review, explains it on a plain-words Change Card and keeps a live map and spend limits; the same AI agents do the coding; your code changes only when you press Adopt.">
 </p>
 
 **Isn't this just an IDE with skills, or another agent framework?** No. Vistrace makes no model and no new coding agent: its Executor *is* Claude Code, Codex or an API you already use. Vistrace is the layer around that agent, the part those tools leave to you.
@@ -64,10 +61,7 @@ AI tools can write code fast. You often cannot tell what they built, why, or whe
 ## How it works
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works.dark.svg">
-    <img src="assets/how-it-works.svg" width="920" alt="How Vistrace works: you type an idea, Dig asks in rounds, the Planner splits it into steps, the Executor builds each step with Checks and an Evaluator, and you adopt each change from its Change Card">
-  </picture>
+  <img src="assets/how-it-works.svg" width="920" alt="How Vistrace works: you type an idea, Dig asks in rounds, the Planner splits it into steps, the Executor builds each step with Checks and an Evaluator, and you adopt each change from its Change Card">
 </p>
 
 1. **Type your idea** on the home page, in your own words.
