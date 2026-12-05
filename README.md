@@ -46,17 +46,18 @@ AI tools can write code fast. You often cannot tell what they built, why, or whe
   <img src="assets/architecture.svg" width="920" alt="Two columns. The usual way: you write prompts to an AI agent, nothing sits in between, and your code is changed directly. With Vistrace: you describe the idea and press Adopt; Vistrace, on your own computer, asks until it is clear, splits the work into small steps, runs each step in its own copy, checks it with a second AI review, explains it on a plain-words Change Card and keeps a live map and spend limits; the same AI agents do the coding; your code changes only when you press Adopt.">
 </p>
 
-**Isn't this just an IDE with skills, or another agent framework?** No. Vistrace makes no model and no new coding agent: its Executor *is* Claude Code, Codex or an API you already use. Vistrace is the layer around that agent, the part those tools leave to you.
+**How does it compare with Claude Code, Codex, OpenCode and the rest?** It is not one or the other: Claude Code and Codex are the Executors that do the coding inside Vistrace. Vistrace adds the layer around them.
 
-| | An IDE or CLI agent with skills | An agent framework | Vistrace |
-|---|---|---|---|
-| **Made for** | developers who read every diff | developers who build agents in code | anyone with an idea, programmer or not |
-| **What to build** | you write the prompt | you write the code | Dig asks in rounds and flags conflicts and blind spots |
-| **Where changes go** | straight into your files | wherever your code puts them | each step in its own git copy; nothing lands until you press Adopt |
-| **Who checks the work** | you | you build that | Checks, then a separate Evaluator against your own words |
-| **What you see** | a diff | logs | a Change Card in plain words, and a map read from your code |
-| **Spending** | the vendor's limits | you build that | your caps, checked before every call |
-| **The AI** | one agent | any model you wire up | the agents you already have, a different one per role if you like |
+| | Claude Code | Codex | OpenCode | Kiro | Hermes Agent | WorkBuddy | **Vistrace** |
+|---|---|---|---|---|---|---|---|
+| **What it is** | Anthropic's coding agent | OpenAI's coding agent | an open-source terminal coding agent | AWS's spec-driven IDE | Nous Research's open-source general agent | Tencent's desktop office agent | a local app that drives the coding agents you already have |
+| **Before coding** | a plan mode: edits wait for your approval | — | a read-only plan agent | requirements, design and task specs, reviewed phase by phase | — | — | Dig asks in rounds until it is clear; the Planner splits the work into small steps you pick |
+| **Where changes land** | asks before each edit by default | a sandbox with approvals; the app uses git worktrees | straight in the working folder | you can accept or reject each change | the working folder, snapshotted first so you can roll back | the folders you allow | each step in its own git copy, limited to its own files; nothing reaches your project until you press Adopt |
+| **Automatic checks and review** | hooks; code review on GitHub | a `/review` command | — | — | — | — | Checks on every step, then a separate Evaluator reviews it against your own words |
+| **What you see** | chat and diffs | diffs and a review pane | a terminal or web view | specs and diffs | a terminal | chat and files | a Change Card in plain words, and a map read from your code |
+| **Uses your existing subscription** | a Claude plan | a ChatGPT plan | ChatGPT, Claude or Copilot sign-in | — | — | — | drives the Claude Code and Codex you have installed |
+
+— means the official material we read (December 2026) does not say; it does not mean the tool lacks it.
 
 ## How it works
 
