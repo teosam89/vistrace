@@ -13,8 +13,6 @@
 <p align="center">
   <a href="https://github.com/teosam89/vistrace/releases/latest"><img src="https://img.shields.io/github/v/release/teosam89/vistrace?label=download&color=2563eb" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/platform-Windows%20x64-1f2937" alt="Windows x64">
-  <img src="https://img.shields.io/badge/telemetry-none-1f8f5f" alt="No telemetry">
-  <img src="https://img.shields.io/badge/price-free-1f8f5f" alt="Free">
 </p>
 
 <p align="center">

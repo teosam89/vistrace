@@ -11,10 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/teosam89/vistrace/releases/latest"><img src="https://img.shields.io/github/v/release/teosam89/vistrace?label=下載&color=2563eb" alt="最新版本"></a>
-  <img src="https://img.shields.io/badge/平台-Windows%20x64-1f2937" alt="Windows x64">
-  <img src="https://img.shields.io/badge/資料回報-無-1f8f5f" alt="無資料回報">
-  <img src="https://img.shields.io/badge/價格-免費-1f8f5f" alt="免費">
+  <a href="https://github.com/teosam89/vistrace/releases/latest"><img src="https://img.shields.io/github/v/release/teosam89/vistrace?label=%E4%B8%8B%E8%BC%89&color=2563eb" alt="最新版本"></a>
+  <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20x64-1f2937" alt="Windows x64">
 </p>
 
 <p align="center">
