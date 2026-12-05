@@ -40,6 +40,27 @@ AI tools can write code fast. You often cannot tell what they built, why, or whe
   <img src="assets/hero.png" width="920" alt="A project's architecture map in Vistrace, with every part built">
 </p>
 
+## Architecture
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/architecture.dark.svg">
+    <img src="assets/architecture.svg" width="920" alt="Vistrace's architecture: you describe the idea, adopt or discard each change and watch the map. Inside Vistrace, on your computer: Dig and the Planner work out what to build; each step goes through the Executor, Checks, an Evaluator and a Change Card; Derivation reads your code into the Project Graph, and the Learning Loop and Extensions improve the skills. Fixed protections hold for every step. The engines are the ones you already have, and your project folder changes only when you press Adopt.">
+  </picture>
+</p>
+
+**Isn't this just an IDE with skills, or another agent framework?** No. Vistrace makes no model and no new coding agent: its Executor *is* Claude Code, Codex or an API you already use. Vistrace is the layer around that agent, the part those tools leave to you.
+
+| | An IDE or CLI agent with skills | An agent framework | Vistrace |
+|---|---|---|---|
+| **Made for** | developers who read every diff | developers who build agents in code | anyone with an idea, programmer or not |
+| **What to build** | you write the prompt | you write the code | Dig asks in rounds and flags conflicts and blind spots |
+| **Where changes go** | straight into your files | wherever your code puts them | each step in its own git copy; nothing lands until you press Adopt |
+| **Who checks the work** | you | you build that | Checks, then a separate Evaluator against your own words |
+| **What you see** | a diff | logs | a Change Card in plain words, and a map read from your code |
+| **Spending** | the vendor's limits | you build that | your caps, checked before every call |
+| **The AI** | one agent | any model you wire up | the agents you already have, a different one per role if you like |
+
 ## How it works
 
 <p align="center">
