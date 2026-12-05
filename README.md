@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/teosam89/vistrace/releases/latest"><img src="https://img.shields.io/github/v/release/teosam89/vistrace?label=download&color=2563eb" alt="Latest release"></a>
-  <img src="https://img.shields.io/badge/platform-Windows%20x64-1f2937" alt="Windows x64">
+  <a href="https://github.com/teosam89/vistrace/releases/latest"><img src="https://img.shields.io/github/v/release/teosam89/vistrace?label=download&color=2563eb&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgM3YxMiIvPjxwYXRoIGQ9Ik02LjUgMTBsNS41IDUuNSA1LjUtNS41Ii8%2BPHBhdGggZD0iTTQgMTkuNWgxNiIvPjwvc3ZnPg%3D%3D" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/platform-Windows%20x64-1f2937?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjkuNSIgaGVpZ2h0PSI5LjUiLz48cmVjdCB4PSIxMi41IiB5PSIyIiB3aWR0aD0iOS41IiBoZWlnaHQ9IjkuNSIvPjxyZWN0IHg9IjIiIHk9IjEyLjUiIHdpZHRoPSI5LjUiIGhlaWdodD0iOS41Ii8%2BPHJlY3QgeD0iMTIuNSIgeT0iMTIuNSIgd2lkdGg9IjkuNSIgaGVpZ2h0PSI5LjUiLz48L3N2Zz4%3D" alt="Windows x64">
 </p>
 
 <p align="center">
@@ -42,14 +42,12 @@ AI tools can write code fast. You often cannot tell what they built, why, or whe
 
 ## How it works
 
-```
-  Idea  →  Requirements  →  Plan  →  Making  →  See it
-   you       Dig asks        Planner   Executor   open the
-   type      in rounds       splits    builds,    result in
-   it                        it into   Checks +   your browser
-                             steps     Evaluator
-                                       review it
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works.dark.svg">
+    <img src="assets/how-it-works.svg" width="920" alt="How Vistrace works: you type an idea, Dig asks in rounds, the Planner splits it into steps, the Executor builds each step with Checks and an Evaluator, and you adopt each change from its Change Card">
+  </picture>
+</p>
 
 1. **Type your idea** on the home page, in your own words.
 2. **Answer a few rounds of questions.** Dig turns the answers into a plan, and flags blind spots and conflicts.
@@ -203,16 +201,6 @@ They are planned. Windows comes first.
 
 **Can I use it if I cannot program?**
 Yes. That is who it is designed for. Developers get a developer mode with more detail and control.
-
-## Roadmap
-
-- [x] Windows release
-- [x] An installer, a first-run guide and one-click updates
-- [x] Claude Code, Codex and OpenAI API engines, chosen per role
-- [x] The workflow map
-- [x] Switches for optional roles
-- [x] Custom roles and the role gallery
-- [ ] macOS and Linux releases
 
 ## Feedback
 

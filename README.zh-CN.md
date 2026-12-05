@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/teosam89/vistrace/releases/latest"><img src="https://img.shields.io/github/v/release/teosam89/vistrace?label=%E4%B8%8B%E8%BD%BD&color=2563eb" alt="最新版本"></a>
-  <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20x64-1f2937" alt="Windows x64">
+  <a href="https://github.com/teosam89/vistrace/releases/latest"><img src="https://img.shields.io/github/v/release/teosam89/vistrace?label=%E4%B8%8B%E8%BD%BD&color=2563eb&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgM3YxMiIvPjxwYXRoIGQ9Ik02LjUgMTBsNS41IDUuNSA1LjUtNS41Ii8%2BPHBhdGggZD0iTTQgMTkuNWgxNiIvPjwvc3ZnPg%3D%3D" alt="最新版本"></a>
+  <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20x64-1f2937?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjkuNSIgaGVpZ2h0PSI5LjUiLz48cmVjdCB4PSIxMi41IiB5PSIyIiB3aWR0aD0iOS41IiBoZWlnaHQ9IjkuNSIvPjxyZWN0IHg9IjIiIHk9IjEyLjUiIHdpZHRoPSI5LjUiIGhlaWdodD0iOS41Ii8%2BPHJlY3QgeD0iMTIuNSIgeT0iMTIuNSIgd2lkdGg9IjkuNSIgaGVpZ2h0PSI5LjUiLz48L3N2Zz4%3D" alt="Windows x64">
 </p>
 
 <p align="center">
@@ -42,12 +42,12 @@ AI 写代码很快，但你往往不知道它做了什么、为什么这么做�
 
 ## 怎么运作
 
-```
-  想法  →  需求  →  计划  →  制作  →  看效果
-  你写下   需求挖掘  规划者    执行者动手做，  在浏览器里
-  想法     分几轮    拆成      自动检查和     打开做好的
-           问你      一步步    评估者把关     东西
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/how-it-works.zh-CN.dark.svg">
+    <img src="assets/how-it-works.zh-CN.svg" width="920" alt="Vistrace 怎么运作：你写下想法，需求挖掘分几轮提问，规划者拆成步骤，执行者逐步制作并经过自动检查和评估者把关，你从变更卡片采用每个改动">
+  </picture>
+</p>
 
 1. **在首页写下你的想法**，用你自己的话就行。
 2. **回答几轮问题。** 需求挖掘把你的回答整理成计划，并指出你没想到的地方和互相矛盾的地方。
@@ -199,16 +199,6 @@ Vistrace 本身免费。AI 做事用的是你自己的订阅或 API 账号。
 
 **不会编程能用吗？**
 能，它就是为这样的人设计的。开发者可以打开开发者模式，看到更多细节、做更多控制。
-
-## 路线图
-
-- [x] Windows 版
-- [x] 安装程序、首次设置向导和一键更新
-- [x] Claude Code、Codex 和 OpenAI API 引擎，按角色分别选
-- [x] 工作流全图
-- [x] 可选角色的开关
-- [x] 自定义角色和角色库
-- [ ] macOS 和 Linux 版
 
 ## 反馈
 
