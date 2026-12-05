@@ -47,7 +47,7 @@ AI 寫程式很快，但你往往不知道它做了什麼、為什麼這樣做�
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/architecture.zh-TW.dark.svg">
-    <img src="assets/architecture.zh-TW.svg" width="920" alt="Vistrace 的架構：你說想法、決定採用哪個改動、看架構圖。Vistrace 在你的電腦上執行：需求挖掘和規劃者弄清楚要做什麼；每一步經過執行者、自動檢查、評估者，最後是一張變更卡片；推導直接讀你的程式碼畫出專案架構圖，學習循環和擴充讓技能越用越好。每一步都有固定保護。做事的是你已經有的 AI 引擎，你的專案資料夾只有你按「採用」才會改。">
+    <img src="assets/architecture.zh-TW.svg" width="920" alt="左右對比。一般做法：你直接給 AI agent 寫提示詞，中間什麼都沒有，程式碼邊做邊被直接改。用 Vistrace：你只說想法、最後按採用；Vistrace 在你自己的電腦上問到清楚為止、拆成小步驟、每一步在獨立副本裡做、自動檢查並由另一個 AI 把關、用白話的變更卡片說明、還有即時架構圖和花費上限；寫程式的還是同樣的 AI agent；你的程式碼只有你按採用才會改。">
   </picture>
 </p>
 

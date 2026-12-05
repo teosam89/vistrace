@@ -45,7 +45,7 @@ AI 写代码很快，但你往往不知道它做了什么、为什么这么做�
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/architecture.zh-CN.dark.svg">
-    <img src="assets/architecture.zh-CN.svg" width="920" alt="Vistrace 的架构：你说想法、决定采用哪个改动、看架构图。Vistrace 在你的电脑上运行：需求挖掘和规划者弄清楚要做什么；每一步经过执行者、自动检查、评估者，最后是一张变更卡片；推导直接读你的代码画出项目架构图，学习循环和扩展让技能越用越好。每一步都有固定保护。干活的是你已经有的 AI 引擎，你的项目文件夹只有你点「采用」才会改。">
+    <img src="assets/architecture.zh-CN.svg" width="920" alt="左右对比。普通做法：你直接给 AI agent 写提示词，中间什么都没有，代码边做边被直接改。用 Vistrace：你只说想法、最后点采用；Vistrace 在你自己的电脑上问到清楚为止、拆成小步骤、每一步在独立副本里做、自动检查并由另一个 AI 把关、用大白话的变更卡片说明、还有实时架构图和花费上限；写代码的还是同样的 AI agent；你的代码只有你点采用才会改。">
   </picture>
 </p>
 

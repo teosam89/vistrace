@@ -45,7 +45,7 @@ AI tools can write code fast. You often cannot tell what they built, why, or whe
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/architecture.dark.svg">
-    <img src="assets/architecture.svg" width="920" alt="Vistrace's architecture: you describe the idea, adopt or discard each change and watch the map. Inside Vistrace, on your computer: Dig and the Planner work out what to build; each step goes through the Executor, Checks, an Evaluator and a Change Card; Derivation reads your code into the Project Graph, and the Learning Loop and Extensions improve the skills. Fixed protections hold for every step. The engines are the ones you already have, and your project folder changes only when you press Adopt.">
+    <img src="assets/architecture.svg" width="920" alt="Two columns. The usual way: you write prompts to an AI agent, nothing sits in between, and your code is changed directly. With Vistrace: you describe the idea and press Adopt; Vistrace, on your own computer, asks until it is clear, splits the work into small steps, runs each step in its own copy, checks it with a second AI review, explains it on a plain-words Change Card and keeps a live map and spend limits; the same AI agents do the coding; your code changes only when you press Adopt.">
   </picture>
 </p>
 
