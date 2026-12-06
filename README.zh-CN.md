@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://github.com/teosam89/vistrace/releases/latest"><img src="https://img.shields.io/github/v/release/teosam89/vistrace?label=%E4%B8%8B%E8%BD%BD&color=2563eb&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgM3YxMiIvPjxwYXRoIGQ9Ik02LjUgMTBsNS41IDUuNSA1LjUtNS41Ii8%2BPHBhdGggZD0iTTQgMTkuNWgxNiIvPjwvc3ZnPg%3D%3D" alt="最新版本"></a>
   <img src="https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20x64-1f2937?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjkuNSIgaGVpZ2h0PSI5LjUiLz48cmVjdCB4PSIxMi41IiB5PSIyIiB3aWR0aD0iOS41IiBoZWlnaHQ9IjkuNSIvPjxyZWN0IHg9IjIiIHk9IjEyLjUiIHdpZHRoPSI5LjUiIGhlaWdodD0iOS41Ii8%2BPHJlY3QgeD0iMTIuNSIgeT0iMTIuNSIgd2lkdGg9IjkuNSIgaGVpZ2h0PSI5LjUiLz48L3N2Zz4%3D" alt="Windows x64">
+  <img src="https://img.shields.io/badge/Linux%20x64-preview-1f2937?logo=linux&logoColor=white" alt="Linux x64 preview">
 </p>
 
 <p align="center">
@@ -20,10 +21,10 @@
 </p>
 
 <p align="center">
-  <img src="assets/demo.gif" width="920" alt="一个项目的架构图随着制作一块块亮起来，然后在做好的应用里上下滑视频">
+  <img src="assets/demo.gif" width="920" alt="读书打卡小工具的架构图随着制作一块块亮起来，然后在做好的应用里看连续天数、热力图，再打一次卡">
 </p>
 
-> **当前状态：** 抢先体验，先出 Windows 版。可以免费下载、免费使用；源代码不公开。
+> **当前状态：** 0.5.0 是第一个正式版。以 Windows 为主，另有 Linux 预览版。可以免费下载、免费使用；源代码不公开。
 
 ## 为什么是 Vistrace
 
@@ -48,14 +49,9 @@ AI 写代码很快，但你往往不知道它做了什么、为什么这么做�
 
 **和 Claude Code、Codex、OpenCode 这些比，有什么不一样？** 它们和 Vistrace 不是二选一：Claude Code 和 Codex 就是 Vistrace 里真正动手写代码的执行者，Vistrace 补的是它们周围那一层。
 
-| | Claude Code | Codex | OpenCode | Kiro | Hermes Agent | WorkBuddy | **Vistrace** |
-|---|---|---|---|---|---|---|---|
-| **是什么** | Anthropic 的编程 agent | OpenAI 的编程 agent | 开源终端编程 agent | AWS 的 spec 驱动 IDE | Nous Research 的开源通用 agent | 腾讯的桌面办公 agent | 本地应用，调度你已有的编程 agent |
-| **动手之前** | 计划模式，你批准后才改 | — | 只读的 plan 模式 | 需求、设计、任务三份 spec，分阶段审阅 | — | — | 需求挖掘分几轮问清楚，规划者拆成你能挑的小步骤 |
-| **改动落在哪** | 默认每次改动前问你 | 沙箱加审批；应用里用 git worktree | 直接改工作目录 | 可以逐块接受或拒绝 | 工作目录，改之前先快照，可回滚 | 你授权的文件夹 | 每一步在独立的 git 副本里，只能改自己负责的文件，你点「采用」才进项目 |
-| **自动检查和审查** | hooks；GitHub 上的代码审查 | `/review` 命令 | — | — | — | — | 每一步自动检查，再由独立的评估者对照你的原话审查 |
-| **你看到什么** | 对话、改动对比 | 改动对比、审查面板 | 终端、网页 | spec、改动对比 | 终端 | 对话、文件 | 大白话的变更卡片，加一张从代码读出来的架构图 |
-| **用你现有的订阅** | Claude 订阅 | ChatGPT 订阅 | ChatGPT、Claude、Copilot 登录 | — | — | — | 直接驱动你已经装好的 Claude Code 和 Codex |
+<p align="center">
+  <img src="assets/comparison.zh-CN.svg" width="920" alt="对比表：Claude Code、Codex、OpenCode、Kiro、Hermes Agent、WorkBuddy 和 Vistrace，分六行比较：是什么、动手之前、改动落在哪、自动检查和审查、你看到什么、用你现有的订阅。Vistrace 是本地应用，调度你已有的编程 agent；需求挖掘问清楚，规划者拆成小步骤；每一步在独立的 git 副本里，你点采用才进项目；每一步自动检查并由独立的评估者审查；你看到大白话的变更卡片和从代码读出来的架构图；直接驱动你已装好的 Claude Code 和 Codex。">
+</p>
 
 — 表示我们读过的官方资料（2026 年 12 月）里没有写到，不代表没有这个功能。
 
@@ -106,7 +102,7 @@ AI 写代码很快，但你往往不知道它做了什么、为什么这么做�
 
 - **从想法开始的首页**：一句话或一个示例想法就能开始；能接着上次的做，也能看到哪些事在等你。
 - **实时架构图**：从你的代码读出来（package.json、Docker Compose、PlatformIO 等），时间线能回放架构是怎么一步步长出来的。
-- **第一天就能跑的起步模板**：小店或咖啡店网站、带后端的网站，还有一个物联网温湿度传感器（ESP32）。它自带模拟传感器，不用任何硬件就能看到实时仪表板。
+- **第一天就能跑的起步模板**：小店或咖啡店网站、带后端的网站、读 CSV 文件的数据看板、一个小小的 AI 应用，还有一个物联网温湿度传感器（ESP32）。它自带模拟传感器，不用任何硬件就能看到实时仪表板。
 - **每个角色用任何引擎**：需求挖掘、规划者、执行者、评估者、总结者、复盘，各自选引擎、模型和思考程度。可选的模型都来自各家官方接口。
 - **每一步都要你点头**：变更卡片、需要时看改动对比、撤销，每一步都有记录。
 - **花费由你控制**：
@@ -188,11 +184,21 @@ AI 写代码很快，但你往往不知道它做了什么、为什么这么做�
 
 </details>
 
+<details>
+<summary>Linux（预览版）</summary>
+
+从 [Releases](https://github.com/teosam89/vistrace/releases/latest) 下载 `vistrace-linux-x64-<版本号>.tar.gz`，解压到你自己的文件夹，在里面运行 `./start-vistrace.sh`；`./stop-vistrace.sh` 停止。它会像 Windows 版一样在应用内自动更新。要删除，在终端里运行 `./vistrace uninstall`。
+
+需要：64 位 Linux，glibc 2.28 或更新（Ubuntu 20.04、Debian 10 及更新），并装好 `git`。key 存在系统钥匙串（GNOME Keyring 或 KWallet）里；没有钥匙串时，可以用环境变量设置 key。暂时没有托盘图标和桌面通知。已在 WSL 和 Debian 10 上测过，还没在真正的 Linux 桌面上试过。
+
+</details>
+
 ## 隐私与安全
 
 - **只在本机：** 应用运行在 `127.0.0.1`，不会暴露给你的网络。
 - **不会多发任何数据出去：** 只有你选的引擎的模型调用、需求挖掘的联网查资料、给它新建的项目安装依赖，你自己发起的登录，以及安装版每天一次的匿名新版本检查（可以关掉）。没有数据上报，也没有统计分析。
-- **key** 存在 Windows 凭据管理器里，从不写进文件。
+- **key** 存在 Windows 凭据管理器里（Linux 上是系统钥匙串），从不写进文件。
+- **更新都有签名：** 每次更新都经过签名，签名或文件对不上的更新，Vistrace 一律拒绝。
 - **相互隔离：** 每一步都在自己的项目副本里做，只能改自己那部分文件，碰不到项目的 git 历史；超出范围的修改会被改回去。
 - **绝不烧录硬件：** 物联网项目一直用模拟传感器，直到你自己去烧录设备。
 
@@ -211,7 +217,7 @@ Vistrace 本身免费。AI 做事用的是你自己的订阅或 API 账号。
 只有你选的引擎做事需要的那部分，和你直接用那个引擎是一样的。
 
 **有 macOS 或 Linux 版吗？**
-在计划中，先出 Windows 版。
+Linux 有预览版，见「安装」里的「Linux（预览版）」。macOS 在计划中。
 
 **不会编程能用吗？**
 能，它就是为这样的人设计的。开发者可以打开开发者模式，看到更多细节、做更多控制。

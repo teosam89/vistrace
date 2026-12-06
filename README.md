@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://github.com/teosam89/vistrace/releases/latest"><img src="https://img.shields.io/github/v/release/teosam89/vistrace?label=download&color=2563eb&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMTIgM3YxMiIvPjxwYXRoIGQ9Ik02LjUgMTBsNS41IDUuNSA1LjUtNS41Ii8%2BPHBhdGggZD0iTTQgMTkuNWgxNiIvPjwvc3ZnPg%3D%3D" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/platform-Windows%20x64-1f2937?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHJlY3QgeD0iMiIgeT0iMiIgd2lkdGg9IjkuNSIgaGVpZ2h0PSI5LjUiLz48cmVjdCB4PSIxMi41IiB5PSIyIiB3aWR0aD0iOS41IiBoZWlnaHQ9IjkuNSIvPjxyZWN0IHg9IjIiIHk9IjEyLjUiIHdpZHRoPSI5LjUiIGhlaWdodD0iOS41Ii8%2BPHJlY3QgeD0iMTIuNSIgeT0iMTIuNSIgd2lkdGg9IjkuNSIgaGVpZ2h0PSI5LjUiLz48L3N2Zz4%3D" alt="Windows x64">
+  <img src="https://img.shields.io/badge/Linux%20x64-preview-1f2937?logo=linux&logoColor=white" alt="Linux x64 preview">
 </p>
 
 <p align="center">
@@ -20,10 +21,10 @@
 </p>
 
 <p align="center">
-  <img src="assets/demo.en.gif" width="920" alt="A project's architecture map lighting up part by part as it was built, then the finished app being scrolled">
+  <img src="assets/demo.en.gif" width="920" alt="A reading check-in app's architecture map lighting up part by part as it was built, then the finished app: the streak, the heatmap and a new check-in">
 </p>
 
-> **Status:** early access, Windows first. Vistrace is free to download and use. Its source code is not public.
+> **Status:** 0.5.0 is the first official release. Windows is the main platform, and a Linux preview is available. Vistrace is free to download and use. Its source code is not public.
 
 ## Why Vistrace
 
@@ -48,14 +49,9 @@ AI tools can write code fast. You often cannot tell what they built, why, or whe
 
 **How does it compare with Claude Code, Codex, OpenCode and the rest?** It is not one or the other: Claude Code and Codex are the Executors that do the coding inside Vistrace. Vistrace adds the layer around them.
 
-| | Claude Code | Codex | OpenCode | Kiro | Hermes Agent | WorkBuddy | **Vistrace** |
-|---|---|---|---|---|---|---|---|
-| **What it is** | Anthropic's coding agent | OpenAI's coding agent | an open-source terminal coding agent | AWS's spec-driven IDE | Nous Research's open-source general agent | Tencent's desktop office agent | a local app that drives the coding agents you already have |
-| **Before coding** | a plan mode: edits wait for your approval | — | a read-only plan agent | requirements, design and task specs, reviewed phase by phase | — | — | Dig asks in rounds until it is clear; the Planner splits the work into small steps you pick |
-| **Where changes land** | asks before each edit by default | a sandbox with approvals; the app uses git worktrees | straight in the working folder | you can accept or reject each change | the working folder, snapshotted first so you can roll back | the folders you allow | each step in its own git copy, limited to its own files; nothing reaches your project until you press Adopt |
-| **Automatic checks and review** | hooks; code review on GitHub | a `/review` command | — | — | — | — | Checks on every step, then a separate Evaluator reviews it against your own words |
-| **What you see** | chat and diffs | diffs and a review pane | a terminal or web view | specs and diffs | a terminal | chat and files | a Change Card in plain words, and a map read from your code |
-| **Uses your existing subscription** | a Claude plan | a ChatGPT plan | ChatGPT, Claude or Copilot sign-in | — | — | — | drives the Claude Code and Codex you have installed |
+<p align="center">
+  <img src="assets/comparison.svg" width="920" alt="Comparison table of Claude Code, Codex, OpenCode, Kiro, Hermes Agent, WorkBuddy and Vistrace across six rows: what it is, before coding, where changes land, automatic checks and review, what you see, and whether it uses your existing subscription. Vistrace is a local app that drives the coding agents you already have; Dig asks until the idea is clear and the Planner splits it into steps; each step runs in its own git copy and reaches your project only when you press Adopt; Checks and a separate Evaluator review every step; you see a plain-words Change Card and a map read from your code; it drives the Claude Code and Codex you have installed.">
+</p>
 
 — means the official material we read (December 2026) does not say; it does not mean the tool lacks it.
 
@@ -111,7 +107,7 @@ The clips are the author's own short films. Shuashua is an original demo in the 
 
 - **An idea-first home.** Start from one sentence, or from an example idea. Pick up where you left off, and see what is waiting for you.
 - **A live architecture map.** Built from your code (package.json, Docker Compose, PlatformIO and more), with a timeline that replays how the architecture grew.
-- **Starter templates that work on day one.** A shop or café website, a site with an API, and an IoT temperature sensor (ESP32) with a simulated sensor, so you see a running dashboard without any hardware.
+- **Starter templates that work on day one.** A shop or café website, a site with an API, a data dashboard for a CSV file, a small AI app, and an IoT temperature sensor (ESP32) with a simulated sensor, so you see a running dashboard without any hardware.
 - **Any engine for any role.** Dig, the Planner, the Executor, the Evaluator, the Summarizer and the Reflector each get their own engine, model and thinking level. The lists come from each engine's own official interface.
 - **You approve everything.** Change Cards, a diff when you want one, rollback, and a log of every step.
 - **Spending you control.** Each subscription has a daily cap: Claude counts model turns, Codex counts calls. Paid APIs have per-task and daily limits. The limit is checked before each call starts.
@@ -190,11 +186,21 @@ Download `vistrace-win-x64-<version>.zip` instead, unzip it anywhere and double-
 
 </details>
 
+<details>
+<summary>Linux (preview)</summary>
+
+Download `vistrace-linux-x64-<version>.tar.gz` from [Releases](https://github.com/teosam89/vistrace/releases/latest), unpack it in a folder you own, and run `./start-vistrace.sh` inside it. `./stop-vistrace.sh` stops it. Vistrace updates itself from inside, as on Windows. To remove it, run `./vistrace uninstall` in a terminal.
+
+You need 64-bit Linux with glibc 2.28 or newer (Ubuntu 20.04 or Debian 10 and newer) and `git`. Keys go into the system keyring (GNOME Keyring or KWallet); without one, you can set a key as an environment variable. There is no tray icon and there are no desktop notifications yet. It was tested in WSL and on Debian 10, not yet on a real Linux desktop.
+
+</details>
+
 ## Privacy and safety
 
 - **Local only.** The app runs at `127.0.0.1` and is never exposed to your network.
 - **Nothing extra leaves your computer.** Only the model calls to the engines you chose, Dig's web research, package installs for projects it creates, the sign-in you start yourself, and, in the installed version, one anonymous check a day for a new Vistrace release (you can turn it off). There is no telemetry and no analytics.
-- **Keys** live in the Windows Credential Manager, never in files.
+- **Keys** live in the Windows Credential Manager (on Linux, the system keyring), never in files.
+- **Signed updates.** Every update is signed, and Vistrace refuses one whose signature or files do not match.
 - **Isolation.** Each step works in its own copy of the project, can only change its own files, and cannot touch your project's git history. Anything outside its scope is put back.
 - **Hardware is never flashed.** IoT projects run against a simulated sensor until you flash a device yourself.
 
@@ -213,7 +219,7 @@ Vistrace itself is free. The AI work runs on your own subscription or API accoun
 Only what the engine you chose needs for its work. That is the same as using that engine directly.
 
 **macOS or Linux?**
-They are planned. Windows comes first.
+Linux has a preview: see *Linux (preview)* under Install. macOS is planned.
 
 **Can I use it if I cannot program?**
 Yes. That is who it is designed for. Developers get a developer mode with more detail and control.
