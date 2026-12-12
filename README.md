@@ -28,7 +28,7 @@
   <img src="assets/demo.en.gif" width="920" alt="A reading check-in app's architecture map lighting up part by part as it was built, then the finished app: the streak, the heatmap and a new check-in">
 </p>
 
-> **Status:** 0.5.0 is the first official release. Windows is the main platform, and a Linux preview is available. Vistrace is free to download and use. Its source code is not public.
+> **Status:** 0.7.0 is the current release. Windows is the main platform, and a Linux preview is available. Vistrace is free to download and use. Its source code is not public.
 
 ## Why Vistrace
 
@@ -44,6 +44,50 @@ AI tools can write code fast. You often cannot tell what they built, why, or whe
 <p align="center">
   <img src="assets/hero.png" width="920" alt="A project's architecture map in Vistrace, with every part built">
 </p>
+
+## What you can make
+
+Type an idea and Vistrace first works out what kind of thing you mean, then asks, plans and builds it with a starter template that already runs. If the idea is not clear, it asks one question first: "What do you want to end up with?"
+
+| Kind | What it is |
+|---|---|
+| **Websites and pages** | A site that shows something to visitors, or collects their answers. |
+| **Tools and apps** | Something people use in the browser and keep data in. |
+| **Mini-games** | Open the page and play a round in a few minutes. Nothing to install. |
+| **Online shop** | A shop that shows products, takes orders and takes payment. |
+| **Hardware devices** | A small device that collects readings, and a page to watch them. |
+| **Video** | A film, music video, launch film or explainer, made as code. |
+
+**Starter templates.** Each one is a small, tested project that opens on day one. The next steps turn it into yours.
+
+| Template | In one line | Styles |
+|---|---|---|
+| Simple website | A home page, an about page, a menu or price list. Nothing is stored. | |
+| Website with a small back end | A site that also keeps bookings, orders, sign-ups or a contact form. | |
+| Content site | A personal page, blog, portfolio or event page. Packs: Event page, Portfolio. | Editorial, Showcase, Poster |
+| App or tool | A tracker, calculator, planner or small tool. Your data stays in the project. Packs: Small business, Money, Health, Learning. | Soft Daylight, Precision Dark |
+| Form collection | A sign-up, survey, RSVP or poll, with a results page and CSV export. | Document, One at a time, Event card |
+| AI app | A small app that asks an AI model for you. It answers with samples until you lend it a key. | Quiet Paper, Deep Focus |
+| Data dashboard | Turns your own CSV file into key figures, charts, filters and a table. | Paper Ledger, Night Console |
+| Mini game | A browser game with a score and a best score. | Fireflies (2D), Test Bench (3D), Paper Valley (2.5D) |
+| Temperature and humidity sensor | ESP32 firmware, an MQTT broker, a small back end and a dashboard, with a simulated sensor so it runs without hardware. | |
+| Film made in code | A trailer, product demo or story film, one folder per shot. | |
+| Launch film made in code | A 10 to 30 second product or brand film with moving type and an end card. | Colour Field, Minimal Premium |
+| Music video made in code | A music video or lyric video cut to your song's own beats. | Poster Type, Ink and Paper, Night Cinema, Pop Cut |
+| Explainer video made in code | An animated explainer in chapters, with one diagram that changes state. | Paper Diagram, Dark Schematic |
+
+A **Style** is a look for one template. You can also have the AI make a Custom Style from words, a picture or a link, and save it under My Styles for later projects.
+
+**Motion.** Every web template starts with real motion: an opening on the first screen, a scroll story or screen-to-screen transitions, and hover and press feedback.
+- **The storyboard** is the first step of a web project. It shows every screen and how each turns into the next. Nothing is built until you adopt it, and you can ask for changes first.
+- **Motion steps** then build each part of the movement, using the strongest model your engine can run (you can turn that off).
+- **27 layouts** set how the pages are laid out and how the type moves, from one giant word to a newspaper front page. Nothing is applied until you pick one.
+- **The Motion Check** opens, scrolls and presses the page in a screenshot browser. A step fails only on the basics: the motion library loads, no page errors, the page is not blank, the storyboard's elements are there and the animations really move something. Everything else is a hint on the Change Card.
+- Web projects can use well-known libraries such as GSAP, three.js and Lenis, each at an exact, checked version.
+
+**Video.** Video projects are built as code. When they are done, **Make the video file** turns the film into an MP4 on your own computer, with a Stop button. The screenshot browser it needs is downloaded once, after you agree.
+
+**See what it made.** These 13 products, websites, games and videos, were made with Vistrace. See them moving on the [product wall at vistrace.org](https://vistrace.org/#made).
 
 ## Architecture
 
@@ -65,7 +109,7 @@ AI tools can write code fast. You often cannot tell what they built, why, or whe
   <img src="assets/how-it-works.svg" width="920" alt="How Vistrace works: you type an idea, Dig asks in rounds, the Planner splits it into steps, the Executor builds each step with Checks and an Evaluator, and you adopt each change from its Change Card">
 </p>
 
-1. **Type your idea** on the home page, in your own words.
+1. **Type your idea** on the home page, in your own words. Vistrace works out what kind of project it is: a website, an app, a game, a shop, a device or a video.
 2. **Answer a few rounds of questions.** Dig turns the answers into a plan, and flags blind spots and conflicts.
 3. **Pick the steps.** The Planner splits the plan into small steps that run one after another.
 4. **Watch it build.** Each step runs in its own isolated copy of the project. Then automatic Checks run, and an Evaluator reviews the result against what you asked for.
@@ -76,6 +120,8 @@ AI tools can write code fast. You often cannot tell what they built, why, or whe
   &nbsp;
   <img src="assets/change-card.png" width="360" alt="A Change Card: what the step changed, in plain words, and what to check">
 </p>
+
+**Then keep improving it.** A project moves in numbered iterations: building it the first time is iteration 1, and each later round of changes is the next one. The pencil in the top bar jots down an idea or a problem in a sentence (the Idea Box), and you pick which ones to take into the next iteration. When one closes, Vistrace writes plain-words notes, and you can undo a whole iteration.
 
 The whole workflow, every role and every safety rule is shown inside the app, under **Settings › Workflow**.
 
@@ -110,8 +156,11 @@ The clips are the author's own short films. Shuashua is an original demo in the 
 ## Features
 
 - **An idea-first home.** Start from one sentence, or from an example idea. Pick up where you left off, and see what is waiting for you.
-- **A live architecture map.** Built from your code (package.json, Docker Compose, PlatformIO and more), with a timeline that replays how the architecture grew.
-- **Starter templates that work on day one.** A shop or café website, a site with an API, a data dashboard for a CSV file, a small AI app, and an IoT temperature sensor (ESP32) with a simulated sensor, so you see a running dashboard without any hardware.
+- **A live architecture map.** Built from your code (package.json, Docker Compose, PlatformIO and more), with a timeline that replays how the architecture grew. Each line says in plain words how two parts are related, such as "reads and writes data". Parts that need you, or that changed since your last visit, are marked.
+- **Starter templates that work on day one.** Websites, apps, forms, an AI app, a data dashboard, mini games, an IoT sensor and four kinds of video, each with its own Styles. See *What you can make* above. The IoT template runs on a simulated sensor, so you see a running dashboard without any hardware.
+- **Motion that you approve first.** A storyboard step, motion steps and a Motion Check, with 27 layouts to choose from.
+- **Iterations and an Idea Box.** Keep improving a project in numbered batches, and undo a whole one if you change your mind.
+- **Video made into an MP4.** One click on the done card, on your own computer.
 - **Any engine for any role.** Dig, the Planner, the Executor, the Evaluator, the Summarizer and the Reflector each get their own engine, model and thinking level. The lists come from each engine's own official interface.
 - **You approve everything.** Change Cards, a diff when you want one, rollback, and a log of every step.
 - **Spending you control.** Each subscription has a daily cap: Claude counts model turns, Codex counts calls. Paid APIs have per-task and daily limits. The limit is checked before each call starts.
