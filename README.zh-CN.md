@@ -17,6 +17,10 @@
 </p>
 
 <p align="center">
+  <a href="https://vistrace.org"><b>官网 vistrace.org</b></a> · <a href="https://vistrace.org/download">下载</a>
+</p>
+
+<p align="center">
   <a href="README.md">English</a> · <b>简体中文</b> · <a href="README.zh-TW.md">繁體中文</a>
 </p>
 

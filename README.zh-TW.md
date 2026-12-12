@@ -1,4 +1,8 @@
 <p align="center">
+  <a href="https://vistrace.org"><b>官網 vistrace.org</b></a> · <a href="https://vistrace.org/download">下載</a>
+</p>
+
+<p align="center">
   <img src="assets/logo.png" width="88" alt="Vistrace">
 </p>
 
