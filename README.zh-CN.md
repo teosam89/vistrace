@@ -87,7 +87,61 @@ AI 写代码很快，但你往往不知道它做了什么、为什么这么做�
 
 **视频。** 视频项目是用代码做出来的。做好之后，点「做成视频文件」，就会在你自己的电脑上把影片做成 MP4，随时可以停止。它需要的截图浏览器只在你同意后下载一次。
 
-**看看做出来的东西。** 这 13 件作品，有网站、有游戏、有视频，都是用 Vistrace 做的。到 [vistrace.org 的作品墙](https://vistrace.org/#made)看它们动起来。
+## 用 Vistrace 做出来的
+
+下面每一件作品，都是用 Vistrace 从一句话做出来的。它们都是真实跑出来的，里面的示例数据全部是虚构的。每个 GIF 都是从作品自己的循环录像里截的几秒；画面里的名字和文字是作品自己的。
+
+### 网站
+
+<p align="center">
+  <img src="assets/made/festival.gif" width="30%" alt="潮汐电子音乐节">
+  <img src="assets/made/watch.gif" width="30%" alt="ORBIT 智能手表">
+  <img src="assets/made/coffee.gif" width="30%" alt="山野咖啡">
+  <img src="assets/made/portfolio.gif" width="30%" alt="林夏 · 平面设计师">
+  <img src="assets/made/finance.gif" width="30%" alt="余白 个人财务仪表盘">
+  <img src="assets/made/sensor.gif" width="30%" alt="栖 · 智能家居面板">
+</p>
+
+- **潮汐电子音乐节** — 内容网站 · 海报 — 「做一个活动网页：6 个场景的竖向滚动叙事，一片用代码画出的 3D 海浪贯穿全页」
+- **ORBIT 智能手表** — 简单的网站 — 「一款叫 ORBIT 的高端智能手表的发布网页」
+- **山野咖啡** — 简单的网站 — 「为虚构的精品咖啡品牌做一个只有一页的品牌官网，更像一件动效作品：开场动画、随滚动推进的叙事场景、跟着鼠标走的光影和粒子效果」
+- **林夏 · 平面设计师** — 内容网站 · 编辑部 — 「虚构的独立视觉设计师的单页滚动叙事作品集，重点是三维卡片叙事和滚动动效」
+- **余白 个人财务仪表盘** — 内容网站 · 编辑部 — 「一张 three.js 玻璃银行卡在固定的 3D 舞台里，随竖向滚动依次变出余额、本月支出、分类、预算、储蓄目标和账单」
+- **栖 · 智能家居面板** — 内容网站 · 展柜 — 「一个全屋传感器看板网页，只做网页，用演示数据，不接真实设备」
+
+### 网店
+
+<p align="center">
+  <img src="assets/made/sneaker.gif" width="30%" alt="鞋柜 SNKR">
+  <img src="assets/made/flower.gif" width="30%" alt="花间集 Bloom Studio">
+</p>
+
+- **鞋柜 SNKR** — 带后台的网站 — 「一家卖全新正品潮牌球鞋的网店，重点是炫彩的动效和交互体验；客人选鞋选码提交订单，店主再联系收款发货」
+- **花间集 Bloom Studio** — 内容网站 · 展柜 — 「一个只在浏览器里展示的花店网站作品，靠开场动画、3D 花束、滚动叙事和丰富的微交互打动观众；网店和库存后台都只是用假数据做的视觉演示」
+
+### 小游戏
+
+<p align="center">
+  <img src="assets/made/runner.gif" width="30%" alt="落日公路">
+  <img src="assets/made/td.gif" width="30%" alt="纸谷守卫">
+  <img src="assets/made/rhythm.gif" width="30%" alt="节拍灯塔">
+</p>
+
+- **落日公路** — 小游戏 · 试车台（3D） — 「一个 3D 赛车跑酷网页小游戏」
+- **纸谷守卫** — 小游戏 · 纸谷飞行（2.5D） — 「一个 2.5D 纸艺风格的塔防网页小游戏」
+- **节拍灯塔** — 小游戏 · 萤湖夜航（2D） — 「一个节奏音游网页小游戏」
+
+### 视频
+
+<p align="center">
+  <img src="assets/made/promo-film.gif" width="30%" alt="ORBIT 宣传短片">
+  <img src="assets/made/dataviz-film.gif" width="30%" alt="海边小城的一年">
+</p>
+
+- **ORBIT 宣传短片** — 用代码做的发布宣传片 · 极简高级 — 「ORBIT 智能手表的产品宣传短片，20 到 30 秒」
+- **海边小城的一年** — 用代码做的讲解视频 · 纸上图解 — 「一部 30 秒、无声的横屏数据动画：虚构海边小城从一月到十二月的气温、游客和用电，以大号数字和中文字体排版为主，浅色、只有一个强调色」
+
+到 [vistrace.org 的作品墙](https://vistrace.org/#made)看它们完整地动起来。
 
 ## 架构
 

@@ -87,7 +87,61 @@ A **Style** is a look for one template. You can also have the AI make a Custom S
 
 **Video.** Video projects are built as code. When they are done, **Make the video file** turns the film into an MP4 on your own computer, with a Stop button. The screenshot browser it needs is downloaded once, after you agree.
 
-**See what it made.** These 13 products, websites, games and videos, were made with Vistrace. See them moving on the [product wall at vistrace.org](https://vistrace.org/#made).
+## Made with Vistrace
+
+Every one of these was made with Vistrace from a single sentence. They are real runs, and all the sample data in them is fictional. Each GIF is a few seconds cut from the product's own loop; the names and text inside are the products' own (in Chinese).
+
+### Websites
+
+<p align="center">
+  <img src="assets/made/festival.gif" width="30%" alt="Tide Electronic Music Festival">
+  <img src="assets/made/watch.gif" width="30%" alt="ORBIT Smartwatch">
+  <img src="assets/made/coffee.gif" width="30%" alt="Mountain Coffee">
+  <img src="assets/made/portfolio.gif" width="30%" alt="Lin Xia, Graphic Designer">
+  <img src="assets/made/finance.gif" width="30%" alt="Yubai Personal Finance">
+  <img src="assets/made/sensor.gif" width="30%" alt="Qi, Smart Home Panel">
+</p>
+
+- **潮汐电子音乐节** (Tide Electronic Music Festival) — Content site · Poster — "a festival page: a vertical scroll story in 6 scenes, with a 3D ocean wave drawn in code running through the whole page"
+- **ORBIT 智能手表** (ORBIT Smartwatch) — Simple website — "a launch page for a high-end smartwatch called ORBIT"
+- **山野咖啡** (Mountain Coffee) — Simple website — "a one-page brand site for a fictional specialty coffee brand, more like a piece of motion work: an opening, scenes that advance as you scroll, light and particles that follow the mouse"
+- **林夏 · 平面设计师** (Lin Xia, Graphic Designer) — Content site · Editorial — "a one-page scroll-story portfolio for a fictional visual designer, built around 3D card storytelling and scroll motion"
+- **余白 个人财务仪表盘** (Yubai Personal Finance) — Content site · Editorial — "a glass bank card on a fixed 3D stage that, as you scroll, turns into the balance, this month's spending, categories, budget, savings goal and bills"
+- **栖 · 智能家居面板** (Qi, Smart Home Panel) — Content site · Showcase — "a whole-home sensor dashboard page, web only, with demo data and no real device"
+
+### Shops
+
+<p align="center">
+  <img src="assets/made/sneaker.gif" width="30%" alt="SNKR Sneaker Shop">
+  <img src="assets/made/flower.gif" width="30%" alt="Bloom Studio">
+</p>
+
+- **鞋柜 SNKR** (SNKR Sneaker Shop) — Website with a small back end — "a shop for new, genuine streetwear sneakers, with the focus on colourful motion and interaction; the customer picks a shoe and size and sends an order, and the owner follows up by hand"
+- **花间集 Bloom Studio** — Content site · Showcase — "a flower shop site shown in the browser only, winning people over with an opening animation, a 3D bouquet, a scroll story and rich micro-interactions; the shop and the stock back office are visual demos on fake data"
+
+### Mini games
+
+<p align="center">
+  <img src="assets/made/runner.gif" width="30%" alt="Sunset Highway">
+  <img src="assets/made/td.gif" width="30%" alt="Paper Valley Guard">
+  <img src="assets/made/rhythm.gif" width="30%" alt="Beat Lighthouse">
+</p>
+
+- **落日公路** (Sunset Highway) — Mini game · Test Bench (3D) — "a 3D racing runner mini game for the web"
+- **纸谷守卫** (Paper Valley Guard) — Mini game · Paper Valley (2.5D) — "a 2.5D paper-craft tower defence mini game for the web"
+- **节拍灯塔** (Beat Lighthouse) — Mini game · Fireflies (2D) — "a rhythm mini game for the web"
+
+### Videos
+
+<p align="center">
+  <img src="assets/made/promo-film.gif" width="30%" alt="ORBIT Promo Film">
+  <img src="assets/made/dataviz-film.gif" width="30%" alt="A Year in a Seaside Town">
+</p>
+
+- **ORBIT 宣传短片** (ORBIT Promo Film) — Launch film made in code · Minimal Premium — "a 20 to 30 second product promo film for the ORBIT smartwatch"
+- **海边小城的一年** (A Year in a Seaside Town) — Explainer video made in code · Paper Diagram — "a 30 second silent landscape data animation: a fictional seaside town's temperature, visitors and power use from January to December, mostly big numbers and type, light, with one accent colour"
+
+See them all, moving and full size, on the [product wall at vistrace.org](https://vistrace.org/#made).
 
 ## Architecture
 
