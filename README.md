@@ -89,7 +89,7 @@ A **Style** is a look for one template. You can also have the AI make a Custom S
 
 ## Made with Vistrace
 
-Every one of these was made with Vistrace from a single sentence. They are real runs, and all the sample data in them is fictional. Each GIF is a few seconds cut from the product's own loop; the names and text inside are the products' own (in Chinese).
+Every one of these was built in real Vistrace runs, step by step, starting from a written idea. The quotes are each project's goal as recorded in its plan, and all the sample data is fictional. Each GIF is a few seconds cut from the product's own loop; the names and text inside are the products' own (in Chinese).
 
 ### Websites
 
